@@ -1,4 +1,4 @@
-FROM golang:1.10.1 AS go-builder
+FROM golang:1.27 AS go-builder
 WORKDIR /go
 RUN go get github.com/wcharczuk/go-chart
 COPY picasso.go /go
